@@ -39,4 +39,4 @@ Allow: /
 
 Disallow: /assets/*.map
 
-Sitemap: https://jerrysam039-ship-it.github.io/sitemap.xml
+Sitemap: https://cyrilsham.me/sitemap.xml

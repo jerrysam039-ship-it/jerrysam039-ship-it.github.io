@@ -127,9 +127,11 @@ const ContactSection = () => {
                <span className="footer-tagline">BUILDING CONNECTIONS.</span>
             </div>
             <nav className="footer-nav" aria-label="Footer navigation">
-              <a href="#hero" className="footer-nav-link technical-text" onClick={(e) => { e.preventDefault(); document.getElementById('hero')?.scrollIntoView({ behavior: 'smooth' }); }}>TOP</a>
+              <a href="/" className="footer-nav-link technical-text">HOME</a>
+              <a href="/about" className="footer-nav-link technical-text">ABOUT</a>
+              <a href="/writing" className="footer-nav-link technical-text">WRITING</a>
               <a href="#projects" className="footer-nav-link technical-text" onClick={(e) => { e.preventDefault(); document.getElementById('projects')?.scrollIntoView({ behavior: 'smooth' }); }}>PROJECTS</a>
-              <a href="#contact" className="footer-nav-link technical-text" onClick={(e) => { e.preventDefault(); document.getElementById('contact')?.scrollIntoView({ behavior: 'smooth' }); }}>CONTACT</a>
+              <a href="/contact" className="footer-nav-link technical-text">CONTACT</a>
             </nav>
             <div className="footer-right">
                <span className="footer-year">© {Math.max(2027, new Date().getFullYear())} Cyril Sham J · Last updated <time dateTime="2026-12-14">Dec 14, 2026</time></span>

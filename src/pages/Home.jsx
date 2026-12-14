@@ -44,6 +44,7 @@ const Home = ({ introFinished, setIntroFinished }) => {
         <html lang="en" />
         <title>{pageTitle}</title>
         <meta name="description" content={pageDescription} />
+        <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1" />
         <link rel="canonical" href={canonicalUrl} />
         <meta property="og:type" content="website" />
         <meta property="og:url" content={canonicalUrl} />
@@ -61,7 +62,7 @@ const Home = ({ introFinished, setIntroFinished }) => {
       
       {!introFinished && <IntroSequence onComplete={() => setIntroFinished(true)} />}
       
-      <div className={`home-content ${introFinished ? 'is-visible' : 'is-hidden'}`}>
+      <div className="home-content is-visible">
         <Hero />
         <StatsMarquee />
         <About />

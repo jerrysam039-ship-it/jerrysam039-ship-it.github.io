@@ -107,6 +107,7 @@ const ProjectDetail = () => {
         <html lang="en" />
         <title>{pageTitle}</title>
         <meta name="description" content={pageDesc} />
+        <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1" />
         <link rel="canonical" href={canonicalUrl} />
         <meta property="og:type" content="article" />
         <meta property="og:url" content={canonicalUrl} />
@@ -122,7 +123,14 @@ const ProjectDetail = () => {
       </Helmet>
 
       <div className="project-detail-overlay">
-        
+        <nav aria-label="Breadcrumb" className="technical-text" style={{ marginBottom: '1.5rem', display: 'flex', gap: '0.5rem', flexWrap: 'wrap' }}>
+          <a href="/" onClick={(e) => { e.preventDefault(); handleReturn(); }}>Home</a>
+          <span aria-hidden="true">/</span>
+          <span>Projects</span>
+          <span aria-hidden="true">/</span>
+          <span>{project.title}</span>
+        </nav>
+
         <button className="return-btn technical-text" onClick={handleReturn}>
           ← RETURN TO UNIVERSE
         </button>
@@ -197,6 +205,20 @@ const ProjectDetail = () => {
               </div>
             )}
 
+            {cs.problem && (
+              <div className="project-section">
+                <h2 className="technical-text section-title">THE PROBLEM</h2>
+                <p className="body-text">{cs.problem}</p>
+              </div>
+            )}
+
+            {cs.approach && (
+              <div className="project-section">
+                <h2 className="technical-text section-title">THE APPROACH</h2>
+                <p className="body-text">{cs.approach}</p>
+              </div>
+            )}
+
             {cs.idea && (
               <div className="project-section">
                 <h2 className="technical-text section-title">THE IDEA</h2>
@@ -222,6 +244,20 @@ const ProjectDetail = () => {
               <div className="project-section">
                 <h2 className="technical-text section-title">TECHNOLOGY</h2>
                 <p className="body-text">{cs.technology}</p>
+                {project.technologies && project.technologies.length > 0 && (
+                  <ul className="technical-text" style={{ display: 'flex', flexWrap: 'wrap', gap: '0.5rem', listStyle: 'none', marginTop: '1rem' }}>
+                    {project.technologies.map((tech) => (
+                      <li key={tech} style={{ border: '1px solid var(--color-border)', padding: '0.3rem 0.7rem', borderRadius: '4px' }}>{tech}</li>
+                    ))}
+                  </ul>
+                )}
+              </div>
+            )}
+
+            {cs.result && (
+              <div className="project-section">
+                <h2 className="technical-text section-title">OUTCOME</h2>
+                <p className="body-text">{cs.result}</p>
               </div>
             )}
 
@@ -238,6 +274,16 @@ const ProjectDetail = () => {
                 <p className="body-text">{cs.learned}</p>
               </div>
             )}
+
+            <div className="project-section">
+              <h2 className="technical-text section-title">ENGINEERING CONTEXT</h2>
+              <p className="body-text">
+                {project.title} is part of Cyril Sham J&apos;s portfolio of production web and digital systems built alongside his B.Sc. Computer Science studies at Loyola College of Arts and Science, Mettala. Every project emphasizes semantic HTML structure, responsive layout across mobile and desktop viewports, fast initial rendering, and purposeful interaction design. Explore more on the{' '}
+                <a href="/about" style={{ textDecoration: 'underline' }}>About Cyril Sham J</a> page, read{' '}
+                <a href="/writing" style={{ textDecoration: 'underline' }}>engineering notes</a>, or{' '}
+                <a href="/contact" style={{ textDecoration: 'underline' }}>get in touch</a>.
+              </p>
+            </div>
             
             {/* If absolutely no case study sections exist, show a minimal subtle placeholder so it doesn't look broken */}
             {!cs.overview && !cs.idea && !cs.experience && !cs.built && !cs.technology && !cs.learned && (

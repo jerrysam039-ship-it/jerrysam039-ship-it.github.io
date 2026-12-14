@@ -6,12 +6,16 @@ import gsap from 'gsap';
 import { ScrollTrigger } from 'gsap/ScrollTrigger';
 import CustomCursor from './components/ui/CustomCursor';
 import ScrollProgress from './components/ui/ScrollProgress';
+import SiteNav from './components/ui/SiteNav';
 import Home from './pages/Home';
+import AboutPage from './pages/AboutPage';
+import WritingPage from './pages/WritingPage';
+import ArticlePage from './pages/ArticlePage';
+import ProjectDetail from './pages/ProjectDetail';
+import ExperimentDetail from './pages/ExperimentDetail';
+import NotFound from './pages/NotFound';
 
 const GlobalCanvas = lazy(() => import('./components/canvas/GlobalCanvas'));
-const ProjectDetail = lazy(() => import('./pages/ProjectDetail'));
-const ExperimentDetail = lazy(() => import('./pages/ExperimentDetail'));
-const NotFound = lazy(() => import('./pages/NotFound'));
 
 gsap.registerPlugin(ScrollTrigger);
 
@@ -57,27 +61,27 @@ const ScrollManager = () => {
   return null;
 };
 
-const AnimatedRoutes = ({ introFinished, setIntroFinished }) => {
+export const AppRoutes = ({ introFinished, setIntroFinished }) => {
   const location = useLocation();
   return (
     <div key={location.pathname} className="page-transition-wrapper">
-      <Suspense fallback={<div className="container" style={{ minHeight: '100vh', display: 'grid', placeItems: 'center' }}><span className="technical-text">LOADING SCENE...</span></div>}>
-        <Routes location={location}>
-          <Route path="/" element={<Home introFinished={introFinished} setIntroFinished={setIntroFinished} />} />
-          <Route path="/contact" element={<Home introFinished={introFinished} setIntroFinished={setIntroFinished} />} />
-          <Route path="/project/:slug" element={<ProjectDetail />} />
-          <Route path="/lab/:slug" element={<ExperimentDetail />} />
-          <Route path="*" element={<NotFound />} />
-        </Routes>
-      </Suspense>
+      <Routes location={location}>
+        <Route path="/" element={<Home introFinished={introFinished} setIntroFinished={setIntroFinished} />} />
+        <Route path="/about" element={<AboutPage />} />
+        <Route path="/writing" element={<WritingPage />} />
+        <Route path="/writing/:slug" element={<ArticlePage />} />
+        <Route path="/contact" element={<Home introFinished={introFinished} setIntroFinished={setIntroFinished} />} />
+        <Route path="/project/:slug" element={<ProjectDetail />} />
+        <Route path="/lab/:slug" element={<ExperimentDetail />} />
+        <Route path="*" element={<NotFound />} />
+      </Routes>
     </div>
   );
 };
 
 function App() {
-  // If landing on a deep link, skip intro
   const [introFinished, setIntroFinished] = useState(
-    window.location.pathname !== '/'
+    typeof window !== 'undefined' ? window.location.pathname !== '/' : true
   );
 
   return (
@@ -86,6 +90,7 @@ function App() {
         <ScrollManager />
         <ScrollProgress />
         <CustomCursor />
+        <SiteNav />
         <div className="ambient-glow" aria-hidden="true" />
         <div className="light-leak" aria-hidden="true" />
         <div className="film-grain" aria-hidden="true" />
@@ -97,7 +102,7 @@ function App() {
 
         {/* HTML Content Overlay */}
         <div className="app-content">
-          <AnimatedRoutes introFinished={introFinished} setIntroFinished={setIntroFinished} />
+          <AppRoutes introFinished={introFinished} setIntroFinished={setIntroFinished} />
         </div>
       </Router>
     </HelmetProvider>

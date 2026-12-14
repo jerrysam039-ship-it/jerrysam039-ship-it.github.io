@@ -2,7 +2,17 @@ export const faqItems = [
   {
     question: "Who is Cyril Sham J?",
     answer:
-      "Cyril Sham J is a final-year B.Sc. Computer Science student at Loyola College of Arts and Science, Mettala, India, working as a Creative Developer, Frontend Engineer, and Network Engineer."
+      "Cyril Sham J is a final-year B.Sc. Computer Science student at Loyola College of Arts and Science, Mettala, Tamil Nadu, India, working as a Creative Developer, Frontend Engineer, and Network Engineer."
+  },
+  {
+    question: "What does Cyril Sham J do?",
+    answer:
+      "Cyril Sham J designs and builds production web applications, interactive 3D/WebGL experiences, and digital media archives while applying network engineering principles such as TCP/IP, routing, switching, VLANs, and system topology."
+  },
+  {
+    question: "Where is Cyril Sham J based?",
+    answer:
+      "Cyril Sham J is based in Mettala, Tamil Nadu, India, where he is completing his B.Sc. in Computer Science at Loyola College of Arts and Science and leads digital operations for the Loyola Media Team."
   },
   {
     question: "What technologies and disciplines does Cyril Sham J specialize in?",

@@ -1,6 +1,9 @@
 import { create } from 'zustand';
 
+const isBrowser = typeof window !== 'undefined';
+
 const getPerformanceTier = () => {
+  if (!isBrowser) return 'HIGH';
   const isMobile = window.innerWidth <= 768;
   const isTouch = 'ontouchstart' in window || navigator.maxTouchPoints > 0;
   const hwConcurrency = navigator.hardwareConcurrency || 4;
@@ -12,7 +15,7 @@ const getPerformanceTier = () => {
 export const useStore = create((set) => ({
   sceneState: 'HERO', // 'HERO', 'ABOUT', 'PHILOSOPHY', 'JOURNEY', 'UNIVERSE', 'PROJECT', 'MEDIA_SECTION', 'NETWORK'
   scrollProgress: 0,
-  reducedMotion: window.matchMedia('(prefers-reduced-motion: reduce)').matches,
+  reducedMotion: isBrowser ? window.matchMedia('(prefers-reduced-motion: reduce)').matches : false,
   performanceTier: getPerformanceTier(),
   
   hoveredProject: null,
@@ -35,6 +38,8 @@ export const useStore = create((set) => ({
 }));
 
 // Listen for reduced motion changes
-window.matchMedia('(prefers-reduced-motion: reduce)').addEventListener('change', (e) => {
-  useStore.setState({ reducedMotion: e.matches });
-});
+if (isBrowser) {
+  window.matchMedia('(prefers-reduced-motion: reduce)').addEventListener('change', (e) => {
+    useStore.setState({ reducedMotion: e.matches });
+  });
+}

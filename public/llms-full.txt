@@ -4,6 +4,10 @@
 
 Last updated: 2026-12-14
 Canonical URL: https://cyrilsham.me/
+About: https://cyrilsham.me/about
+Writing: https://cyrilsham.me/writing
+Starter Article: https://cyrilsham.me/writing/building-connected-web-systems
+Contact: https://cyrilsham.me/contact
 
 ---
 

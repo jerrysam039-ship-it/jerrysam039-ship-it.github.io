@@ -72,7 +72,7 @@ const ProjectDetail = () => {
   const heroMedia = media.filter(m => m.type === 'hero');
   const otherMedia = media.filter(m => m.type !== 'hero');
 
-  const canonicalUrl = `https://jerrysam039-ship-it.github.io/project/${project.slug}`;
+  const canonicalUrl = `https://cyrilsham.me/project/${project.slug}`;
   const pageTitle = `${project.title} | Cyril Sham J`.slice(0, 60);
   const pageDesc = (project.shortDescription || `${project.title} — ${project.category} project by Cyril Sham J.`).slice(0, 158);
 
@@ -87,7 +87,7 @@ const ProjectDetail = () => {
     author: {
       '@type': 'Person',
       name: 'Cyril Sham J',
-      url: 'https://jerrysam039-ship-it.github.io/',
+      url: 'https://cyrilsham.me/',
     },
   };
 
@@ -95,7 +95,7 @@ const ProjectDetail = () => {
     '@context': 'https://schema.org',
     '@type': 'BreadcrumbList',
     itemListElement: [
-      { '@type': 'ListItem', position: 1, name: 'Home', item: 'https://jerrysam039-ship-it.github.io/' },
+      { '@type': 'ListItem', position: 1, name: 'Home', item: 'https://cyrilsham.me/' },
       { '@type': 'ListItem', position: 2, name: project.title, item: canonicalUrl },
     ],
   };
@@ -111,11 +111,11 @@ const ProjectDetail = () => {
         <meta property="og:url" content={canonicalUrl} />
         <meta property="og:title" content={pageTitle} />
         <meta property="og:description" content={pageDesc} />
-        <meta property="og:image" content="https://jerrysam039-ship-it.github.io/og-image.png" />
+        <meta property="og:image" content="https://cyrilsham.me/og-image.png" />
         <meta name="twitter:card" content="summary_large_image" />
         <meta name="twitter:title" content={pageTitle} />
         <meta name="twitter:description" content={pageDesc} />
-        <meta name="twitter:image" content="https://jerrysam039-ship-it.github.io/og-image.png" />
+        <meta name="twitter:image" content="https://cyrilsham.me/og-image.png" />
         <script type="application/ld+json">{JSON.stringify(projectSchema)}</script>
         <script type="application/ld+json">{JSON.stringify(breadcrumbSchema)}</script>
       </Helmet>

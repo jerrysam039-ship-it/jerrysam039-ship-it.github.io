@@ -5,7 +5,7 @@
 Last updated: 2026-12-14
 
 ## Identity & Links
-- Website: https://jerrysam039-ship-it.github.io/
+- Website: https://cyrilsham.me/
 - Personal Email: jerrysam039@gmail.com
 - Official Email: cyrilsham@loyolacollege.ac.in
 - Phone / WhatsApp: +91 9360424813 (https://wa.me/919360424813)
@@ -19,10 +19,10 @@ Last updated: 2026-12-14
 - Design: UI Design, Design Systems, Typography, Interaction Design, Visual Hierarchy, Dark Mode
 
 ## Selected Projects
-- [ANNU DOMAIN EXPORTS](https://jerrysam039-ship-it.github.io/project/annudomain): Premium grocery delivery scheme designed as an e-commerce digital experience (https://www.annudomain.online).
-- [AET SALEM](https://jerrysam039-ship-it.github.io/project/aet-salem): Online learning and practice platform for Annu Educational Trust (https://www.aetsalem.org).
-- [LOYOLA MEDIA TEAM](https://jerrysam039-ship-it.github.io/project/loyola-media-team): Official digital website and online presence for the Loyola Media Team (https://www.loyolamediateam.online).
-- [LOYOLA MEDIA HUB](https://jerrysam039-ship-it.github.io/project/loyola-media-hub): Digital gallery and event archive for Loyola College of Arts and Science, Mettala (https://www.media.loyolamediateam.online).
+- [ANNU DOMAIN EXPORTS](https://cyrilsham.me/project/annudomain): Premium grocery delivery scheme designed as an e-commerce digital experience (https://www.annudomain.online).
+- [AET SALEM](https://cyrilsham.me/project/aet-salem): Online learning and practice platform for Annu Educational Trust (https://www.aetsalem.org).
+- [LOYOLA MEDIA TEAM](https://cyrilsham.me/project/loyola-media-team): Official digital website and online presence for the Loyola Media Team (https://www.loyolamediateam.online).
+- [LOYOLA MEDIA HUB](https://cyrilsham.me/project/loyola-media-hub): Digital gallery and event archive for Loyola College of Arts and Science, Mettala (https://www.media.loyolamediateam.online).
 
 ## Full Documentation
-- [Full Portfolio Summary](https://jerrysam039-ship-it.github.io/llms-full.txt)
+- [Full Portfolio Summary](https://cyrilsham.me/llms-full.txt)

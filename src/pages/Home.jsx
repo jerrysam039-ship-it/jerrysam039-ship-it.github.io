@@ -26,8 +26,8 @@ const Home = ({ introFinished, setIntroFinished }) => {
     ? 'Connect with Cyril Sham J via email, WhatsApp, GitHub, or Instagram for web development, WebGL experiences, and network engineering collaborations.'
     : 'Portfolio of Cyril Sham J, final-year B.Sc. Computer Science student at Loyola College of Arts and Science, Mettala, building web & network systems.';
   const canonicalUrl = isContactRoute
-    ? 'https://jerrysam039-ship-it.github.io/contact'
-    : 'https://jerrysam039-ship-it.github.io/';
+    ? 'https://cyrilsham.me/contact'
+    : 'https://cyrilsham.me/';
 
   React.useEffect(() => {
     if (isContactRoute && introFinished) {
@@ -49,13 +49,13 @@ const Home = ({ introFinished, setIntroFinished }) => {
         <meta property="og:url" content={canonicalUrl} />
         <meta property="og:title" content={pageTitle} />
         <meta property="og:description" content={pageDescription} />
-        <meta property="og:image" content="https://jerrysam039-ship-it.github.io/og-image.png" />
+        <meta property="og:image" content="https://cyrilsham.me/og-image.png" />
         <meta property="og:image:width" content="1200" />
         <meta property="og:image:height" content="630" />
         <meta name="twitter:card" content="summary_large_image" />
         <meta name="twitter:title" content={pageTitle} />
         <meta name="twitter:description" content={pageDescription} />
-        <meta name="twitter:image" content="https://jerrysam039-ship-it.github.io/og-image.png" />
+        <meta name="twitter:image" content="https://cyrilsham.me/og-image.png" />
         <meta name="theme-color" content="#030305" />
       </Helmet>
       

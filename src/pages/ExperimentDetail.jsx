@@ -19,7 +19,7 @@ const ExperimentDetail = () => {
 
   if (!experiment) return null;
 
-  const canonicalUrl = `https://jerrysam039-ship-it.github.io/lab/${experiment.slug}`;
+  const canonicalUrl = `https://cyrilsham.me/lab/${experiment.slug}`;
   const rawTitle = `${experiment.title} | Cyril Sham J`;
   const pageTitle = rawTitle.length > 60 ? `${experiment.title.slice(0, 42)}… | Cyril Sham J` : rawTitle;
   const pageDesc = (experiment.description || experiment.title).slice(0, 158);
@@ -28,7 +28,7 @@ const ExperimentDetail = () => {
     '@context': 'https://schema.org',
     '@type': 'BreadcrumbList',
     itemListElement: [
-      { '@type': 'ListItem', position: 1, name: 'Home', item: 'https://jerrysam039-ship-it.github.io/' },
+      { '@type': 'ListItem', position: 1, name: 'Home', item: 'https://cyrilsham.me/' },
       { '@type': 'ListItem', position: 2, name: experiment.title, item: canonicalUrl },
     ],
   };
@@ -44,11 +44,11 @@ const ExperimentDetail = () => {
         <meta property="og:url" content={canonicalUrl} />
         <meta property="og:title" content={pageTitle} />
         <meta property="og:description" content={pageDesc} />
-        <meta property="og:image" content="https://jerrysam039-ship-it.github.io/og-image.png" />
+        <meta property="og:image" content="https://cyrilsham.me/og-image.png" />
         <meta name="twitter:card" content="summary_large_image" />
         <meta name="twitter:title" content={pageTitle} />
         <meta name="twitter:description" content={pageDesc} />
-        <meta name="twitter:image" content="https://jerrysam039-ship-it.github.io/og-image.png" />
+        <meta name="twitter:image" content="https://cyrilsham.me/og-image.png" />
         <script type="application/ld+json">{JSON.stringify(breadcrumbSchema)}</script>
       </Helmet>
 

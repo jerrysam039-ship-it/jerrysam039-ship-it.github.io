@@ -101,7 +101,7 @@ const ContactSection = () => {
       <div className="contact-container">
         
         <header className="contact-header">
-          <h1 className="contact-headline" ref={headlineRef}>LET'S CONNECT.</h1>
+          <h2 className="contact-headline" ref={headlineRef}>LET'S CONNECT.</h2>
           <p className="contact-subtitle">OPEN TO IDEAS, COLLABORATION, AND BUILDING SOMETHING MEANINGFUL.</p>
         </header>
 
@@ -132,7 +132,7 @@ const ContactSection = () => {
               <a href="#contact" className="footer-nav-link technical-text" onClick={(e) => { e.preventDefault(); document.getElementById('contact')?.scrollIntoView({ behavior: 'smooth' }); }}>CONTACT</a>
             </nav>
             <div className="footer-right">
-               <span className="footer-year">© {new Date().getFullYear()}</span>
+               <span className="footer-year">© {new Date().getFullYear()} · Last updated <time dateTime="2026-12-14">Dec 14, 2026</time></span>
             </div>
           </div>
           

@@ -1,8 +1,42 @@
 User-agent: *
 Allow: /
 
-# Sitemap location
-Sitemap: https://jerrysam039-ship-it.github.io/sitemap.xml
+User-agent: Googlebot
+Allow: /
 
-# Disallow build artifacts (Vite output filenames with hashes — not needed for SPAs but good practice)
+User-agent: Googlebot-Image
+Allow: /
+
+User-agent: Bingbot
+Allow: /
+
+User-agent: GPTBot
+Allow: /
+
+User-agent: OAI-SearchBot
+Allow: /
+
+User-agent: ChatGPT-User
+Allow: /
+
+User-agent: ClaudeBot
+Allow: /
+
+User-agent: Claude-User
+Allow: /
+
+User-agent: PerplexityBot
+Allow: /
+
+User-agent: Google-Extended
+Allow: /
+
+User-agent: Applebot-Extended
+Allow: /
+
+User-agent: CCBot
+Allow: /
+
 Disallow: /assets/*.map
+
+Sitemap: https://jerrysam039-ship-it.github.io/sitemap.xml

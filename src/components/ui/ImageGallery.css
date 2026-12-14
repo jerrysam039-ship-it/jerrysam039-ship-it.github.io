@@ -116,3 +116,76 @@
 .media-item.is-hero .media-visual {
   border: none;
 }
+
+.media-visual.is-clickable {
+  cursor: pointer;
+}
+
+/* Lightbox Modal */
+.lightbox-backdrop {
+  position: fixed;
+  inset: 0;
+  z-index: 9500;
+  background: rgba(3, 3, 5, 0.94);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: var(--space-8);
+}
+
+.lightbox-stage {
+  max-width: 90vw;
+  max-height: 85vh;
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-4);
+}
+
+.lightbox-image {
+  max-width: 100%;
+  max-height: 75vh;
+  object-fit: contain;
+  border: 1px solid var(--color-border);
+  border-radius: 4px;
+}
+
+.lightbox-caption {
+  display: flex;
+  justify-content: space-between;
+  color: var(--color-text-muted);
+}
+
+.lightbox-close {
+  position: fixed;
+  top: var(--space-6);
+  right: var(--space-6);
+  padding: 0.6rem 1rem;
+  border: 1px solid var(--color-border);
+  border-radius: 4px;
+  background: rgba(10, 10, 12, 0.8);
+  color: var(--color-text-primary);
+}
+
+.lightbox-nav {
+  position: fixed;
+  top: 50%;
+  transform: translateY(-50%);
+  width: 44px;
+  height: 44px;
+  border: 1px solid var(--color-border);
+  border-radius: 50%;
+  background: rgba(10, 10, 12, 0.8);
+  color: var(--color-text-primary);
+  display: grid;
+  place-items: center;
+}
+
+.lightbox-prev {
+  left: var(--space-6);
+}
+
+.lightbox-next {
+  right: var(--space-6);
+}

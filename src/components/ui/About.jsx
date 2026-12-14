@@ -74,7 +74,29 @@ const About = () => {
         
         <div className="about-image-column">
           <div className="about-image-wrapper" ref={imageRef} data-cursor="EXPLORE">
-            <img src="/Cyril.jpeg" alt="Cyril Sham J - Portrait" className="about-image" loading="lazy" />
+            <picture>
+              <source
+                type="image/avif"
+                srcSet="/Cyril-400.avif 400w, /Cyril-800.avif 800w, /Cyril.avif 1024w"
+                sizes="(max-width: 1023px) 90vw, 420px"
+              />
+              <source
+                type="image/webp"
+                srcSet="/Cyril-400.webp 400w, /Cyril-800.webp 800w, /Cyril.webp 1024w"
+                sizes="(max-width: 1023px) 90vw, 420px"
+              />
+              <img
+                src="/Cyril.jpeg"
+                srcSet="/Cyril-400.jpeg 400w, /Cyril-800.jpeg 800w, /Cyril.jpeg 1024w"
+                sizes="(max-width: 1023px) 90vw, 420px"
+                alt="Cyril Sham J — Final-year B.Sc. Computer Science student and Creative Developer"
+                width="1024"
+                height="1280"
+                className="about-image"
+                loading="lazy"
+                decoding="async"
+              />
+            </picture>
             <div className="about-image-overlay"></div>
           </div>
         </div>
@@ -86,13 +108,13 @@ const About = () => {
 
           <div className="about-story" ref={storyRef}>
             <p className="about-paragraph">
-              I'm Cyril Sham J — a final-year Computer Science student at Loyola College of Arts and Science, Mettala, who builds digital products the same way a network engineer builds infrastructure: with precision, purpose and an understanding of how every layer connects to the next.
+              Cyril Sham J is a final-year B.Sc. Computer Science student at Loyola College of Arts and Science, Mettala, India, specializing in Creative Development, Frontend Engineering, and Network Systems.
             </p>
             <p className="about-paragraph">
-              My work sits at the intersection of frontend engineering, network thinking and digital storytelling. I don't separate design from engineering — every interface I build reflects an underlying architecture, and every system I design considers its human interface.
+              He builds production web applications—including Annu Domain Exports, AET Salem, Loyola Media Team, and Loyola Media Hub—using React, JavaScript, Three.js, WebGL, and GSAP ScrollTrigger.
             </p>
             <p className="about-paragraph">
-              I believe the best digital experiences feel inevitable — as if they could not have been built any other way.
+              Combining network engineering fundamentals such as TCP/IP, routing, switching, VLANs, and topology design with modern UI architecture, Cyril Sham J treats every website as a connected, high-performance digital system.
             </p>
           </div>
 
@@ -116,6 +138,10 @@ const About = () => {
             <div className="meta-item">
               <span className="meta-label technical-text">CAMPUS</span>
               <span className="meta-value">METTALA</span>
+            </div>
+            <div className="meta-item">
+              <span className="meta-label technical-text">LAST UPDATED</span>
+              <span className="meta-value"><time dateTime="2026-12-14">DECEMBER 14, 2026</time></span>
             </div>
           </div>
 

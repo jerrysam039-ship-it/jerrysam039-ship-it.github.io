@@ -1,0 +1,30 @@
+{
+  "name": "Cyril Sham J — Portfolio",
+  "short_name": "Cyril Sham J",
+  "description": "Portfolio of Cyril Sham J — Creative Developer, Network Engineer, and Final-Year B.Sc. Computer Science student at Loyola College of Arts and Science, Mettala.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#030305",
+  "theme_color": "#030305",
+  "orientation": "portrait-primary",
+  "icons": [
+    {
+      "src": "/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    },
+    {
+      "src": "/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}

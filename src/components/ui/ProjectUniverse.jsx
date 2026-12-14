@@ -4,6 +4,7 @@ import { ScrollTrigger } from 'gsap/ScrollTrigger';
 import { useStore } from '../../utils/store';
 import { projects } from '../../data/projects';
 import { useNavigate } from 'react-router-dom';
+import { handleCardTiltMove, handleCardTiltLeave } from '../../utils/tilt';
 import './ProjectUniverse.css';
 
 gsap.registerPlugin(ScrollTrigger);
@@ -63,8 +64,10 @@ const ProjectUniverse = () => {
                 key={project.id} 
                 className="project-card"
                 onMouseEnter={() => setHoveredProject(project.id)}
-                onMouseLeave={() => setHoveredProject(null)}
+                onMouseLeave={(e) => { setHoveredProject(null); handleCardTiltLeave(e); }}
+                onMouseMove={handleCardTiltMove}
                 onClick={() => navigate(`/project/${project.slug}`)}
+                data-cursor="PROJECT"
               >
                 <div className="project-card-number">
                   {String(idx + 1).padStart(2, '0')}

@@ -84,7 +84,7 @@ const IntroSequence = ({ onComplete }) => {
       </div>
       
       <div className="intro-main-content">
-        <h1 ref={nameRef} className="display-text intro-name">CYRIL SHAM J</h1>
+        <p ref={nameRef} className="display-text intro-name">CYRIL SHAM J</p>
         <div ref={titleRef} className="intro-title technical-text">
           <span>COMPUTER SCIENCE</span>
           <span>NETWORK ENGINEERING</span>

@@ -1,0 +1,55 @@
+# Cyril Sham J — Full Portfolio Profile
+
+> Cyril Sham J is a final-year B.Sc. Computer Science student at Loyola College of Arts and Science, Mettala, India, specializing in Creative Development, Frontend Engineering, and Network Systems.
+
+Last updated: 2026-12-14
+Canonical URL: https://jerrysam039-ship-it.github.io/
+
+---
+
+## 1. About
+Cyril Sham J builds digital products the same way a network engineer builds infrastructure: with precision, purpose, and an understanding of how every layer connects to the next. His work sits at the intersection of frontend engineering, network thinking, and digital storytelling.
+
+- Full Name: Cyril Sham J
+- Degree: B.Sc. Computer Science (Final Year)
+- Institution: Loyola College of Arts and Science, Mettala
+- Disciplines: Creative Development, Frontend Engineering, Network Engineering, Design Systems
+
+## 2. Skills & Services / Capabilities
+- **Frontend Engineering**: React, JavaScript (ES6+), HTML5, CSS3, Vite, Responsive Design, Accessibility, Performance Optimization.
+- **Creative & 3D Web Development**: Three.js, React Three Fiber, WebGL, GSAP, ScrollTrigger, Lenis Smooth Scroll, Motion Design.
+- **Network Engineering & Architecture**: TCP/IP, Routing, Switching, VLANs, Subnetting, Network Security, Topology Design, Packet Analysis, Git, CI/CD, GitHub Pages.
+- **Visual & Interaction Design**: UI Design, Design Systems, Typography, Interaction Design, Visual Hierarchy, Cinematic Dark Mode.
+
+## 3. Selected Production Projects
+1. **ANNU DOMAIN EXPORTS** (`/project/annudomain`)
+   - Category: E-Commerce / Digital Commerce
+   - Live URL: https://www.annudomain.online
+   - Summary: A premium grocery delivery scheme designed as an e-commerce-style digital experience.
+2. **AET SALEM — ANNU EDUCATIONAL TRUST** (`/project/aet-salem`)
+   - Category: Education / Digital Learning
+   - Live URL: https://www.aetsalem.org
+   - Summary: An online learning and practice platform created for students to learn and practice digitally.
+3. **LOYOLA MEDIA TEAM** (`/project/loyola-media-team`)
+   - Category: Media / Digital Presence
+   - Live URL: https://www.loyolamediateam.online
+   - Summary: Official digital website and online presence for the Loyola Media Team and its officials.
+4. **LOYOLA MEDIA HUB** (`/project/loyola-media-hub`)
+   - Category: Media / Digital Archive
+   - Live URL: https://www.media.loyolamediateam.online
+   - Summary: Digital gallery and archive preserving and presenting events of Loyola College of Arts and Science, Mettala.
+
+## 4. Lab Explorations (Conceptual)
+- `exp-01`: What if digital systems could feel spatial? (`/lab/what-if-digital-systems-could-feel-spatial`)
+- `exp-02`: What if a website could be experienced like a system? (`/lab/what-if-a-website-could-be-experienced-like-a-system`)
+- `exp-03`: What if networks could become interfaces? (`/lab/what-if-networks-could-become-interfaces`)
+- `exp-04`: What if content could move through a system? (`/lab/what-if-content-could-move-through-a-system`)
+- `exp-05`: What if interaction had memory? (`/lab/what-if-interaction-had-memory`)
+- `exp-06`: What if complexity could be made calm? (`/lab/what-if-complexity-could-be-made-calm`)
+
+## 5. Contact & Social Handles
+- Personal Email: jerrysam039@gmail.com
+- Official Email: cyrilsham@loyolacollege.ac.in
+- Phone / WhatsApp: +91 9360424813 (https://wa.me/919360424813)
+- GitHub: https://github.com/jerrysam039-ship-it
+- Instagram: https://www.instagram.com/__jerry.sam__/

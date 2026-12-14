@@ -47,7 +47,21 @@ const Hero = () => {
           .fromTo(ctaRef.current, { y: 20, opacity: 0 }, { y: 0, opacity: 1 }, '-=0.6');
       }
 
-      // Scroll Transition Animation
+      // Scroll Transition & Photo Parallax Animation
+      if (!isReducedMotion) {
+        gsap.to(imageRef.current?.querySelector('.hero-image'), {
+          scale: 1.08,
+          yPercent: 10,
+          ease: 'none',
+          scrollTrigger: {
+            trigger: containerRef.current,
+            start: 'top top',
+            end: 'bottom top',
+            scrub: true,
+          },
+        });
+      }
+
       gsap.to(containerRef.current, {
         scrollTrigger: {
           trigger: containerRef.current,
@@ -70,7 +84,30 @@ const Hero = () => {
       <div className="container hero-container">
         
         <div className="hero-image-wrapper" ref={imageRef}>
-          <img src="/Cyril.jpeg" alt="Cyril Sham J" className="hero-image" loading="eager" />
+          <picture>
+            <source
+              type="image/avif"
+              srcSet="/Cyril-400.avif 400w, /Cyril-800.avif 800w, /Cyril.avif 1024w"
+              sizes="(max-width: 1023px) 280px, 360px"
+            />
+            <source
+              type="image/webp"
+              srcSet="/Cyril-400.webp 400w, /Cyril-800.webp 800w, /Cyril.webp 1024w"
+              sizes="(max-width: 1023px) 280px, 360px"
+            />
+            <img
+              src="/Cyril.jpeg"
+              srcSet="/Cyril-400.jpeg 400w, /Cyril-800.jpeg 800w, /Cyril.jpeg 1024w"
+              sizes="(max-width: 1023px) 280px, 360px"
+              alt="Cyril Sham J — Creative Developer and Network Engineer portrait"
+              width="1024"
+              height="1280"
+              className="hero-image"
+              loading="eager"
+              decoding="async"
+              fetchPriority="high"
+            />
+          </picture>
           <div className="hero-image-overlay"></div>
         </div>
 

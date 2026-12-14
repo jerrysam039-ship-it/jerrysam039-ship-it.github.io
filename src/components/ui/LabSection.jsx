@@ -4,6 +4,7 @@ import { ScrollTrigger } from 'gsap/ScrollTrigger';
 import { useStore } from '../../utils/store';
 import { experimentCategories, experiments } from '../../data/experiments';
 import { useNavigate } from 'react-router-dom';
+import { handleCardTiltMove, handleCardTiltLeave } from '../../utils/tilt';
 import './LabSection.css';
 
 gsap.registerPlugin(ScrollTrigger);
@@ -69,6 +70,8 @@ const LabSection = () => {
                 key={exp.id} 
                 className="experiment-card"
                 onClick={() => navigate(`/lab/${exp.slug}`)}
+                onMouseMove={handleCardTiltMove}
+                onMouseLeave={handleCardTiltLeave}
                 data-cursor="LINK"
               >
                 <div className="experiment-meta">

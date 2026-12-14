@@ -1,0 +1,28 @@
+# Cyril Sham J
+
+> Final-year B.Sc. Computer Science student at Loyola College of Arts and Science, Mettala, India. Creative Developer, Frontend Engineer, and Network Engineer building digital products, network systems, and cinematic web experiences.
+
+Last updated: 2026-12-14
+
+## Identity & Links
+- Website: https://jerrysam039-ship-it.github.io/
+- Personal Email: jerrysam039@gmail.com
+- Official Email: cyrilsham@loyolacollege.ac.in
+- Phone / WhatsApp: +91 9360424813 (https://wa.me/919360424813)
+- GitHub: https://github.com/jerrysam039-ship-it
+- Instagram: https://www.instagram.com/__jerry.sam__/
+
+## Core Skills & Capabilities
+- Frontend Engineering: React, JavaScript, HTML5, CSS3, Vite, Responsive Design
+- Creative Development: Three.js, React Three Fiber, WebGL, GSAP, ScrollTrigger, Lenis, Motion Design
+- Network & Systems Engineering: TCP/IP, Routing, Switching, VLANs, Subnetting, Network Security, Topology Design, Packet Analysis, GitHub Pages, CI/CD, Performance Optimization, Accessibility
+- Design: UI Design, Design Systems, Typography, Interaction Design, Visual Hierarchy, Dark Mode
+
+## Selected Projects
+- [ANNU DOMAIN EXPORTS](https://jerrysam039-ship-it.github.io/project/annudomain): Premium grocery delivery scheme designed as an e-commerce digital experience (https://www.annudomain.online).
+- [AET SALEM](https://jerrysam039-ship-it.github.io/project/aet-salem): Online learning and practice platform for Annu Educational Trust (https://www.aetsalem.org).
+- [LOYOLA MEDIA TEAM](https://jerrysam039-ship-it.github.io/project/loyola-media-team): Official digital website and online presence for the Loyola Media Team (https://www.loyolamediateam.online).
+- [LOYOLA MEDIA HUB](https://jerrysam039-ship-it.github.io/project/loyola-media-hub): Digital gallery and event archive for Loyola College of Arts and Science, Mettala (https://www.media.loyolamediateam.online).
+
+## Full Documentation
+- [Full Portfolio Summary](https://jerrysam039-ship-it.github.io/llms-full.txt)

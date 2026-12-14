@@ -1,6 +1,7 @@
 import React, { useRef, useEffect } from 'react';
 import gsap from 'gsap';
 import { ScrollTrigger } from 'gsap/ScrollTrigger';
+import { handleCardTiltMove, handleCardTiltLeave } from '../../utils/tilt';
 import './SkillsSection.css';
 
 gsap.registerPlugin(ScrollTrigger);
@@ -90,6 +91,8 @@ const SkillsSection = () => {
               key={group.id}
               className="skill-group"
               ref={el => groupsRef.current[idx] = el}
+              onMouseMove={handleCardTiltMove}
+              onMouseLeave={handleCardTiltLeave}
             >
               <div className="skill-group-header">
                 <span className="technical-text skill-category">{group.category}</span>

@@ -5,11 +5,13 @@ import Lenis from 'lenis';
 import gsap from 'gsap';
 import { ScrollTrigger } from 'gsap/ScrollTrigger';
 import CustomCursor from './components/ui/CustomCursor';
+import ScrollProgress from './components/ui/ScrollProgress';
 import Home from './pages/Home';
 
 const GlobalCanvas = lazy(() => import('./components/canvas/GlobalCanvas'));
 const ProjectDetail = lazy(() => import('./pages/ProjectDetail'));
 const ExperimentDetail = lazy(() => import('./pages/ExperimentDetail'));
+const NotFound = lazy(() => import('./pages/NotFound'));
 
 gsap.registerPlugin(ScrollTrigger);
 
@@ -65,6 +67,7 @@ const AnimatedRoutes = ({ introFinished, setIntroFinished }) => {
           <Route path="/contact" element={<Home introFinished={introFinished} setIntroFinished={setIntroFinished} />} />
           <Route path="/project/:slug" element={<ProjectDetail />} />
           <Route path="/lab/:slug" element={<ExperimentDetail />} />
+          <Route path="*" element={<NotFound />} />
         </Routes>
       </Suspense>
     </div>
@@ -81,8 +84,10 @@ function App() {
     <HelmetProvider>
       <Router>
         <ScrollManager />
+        <ScrollProgress />
         <CustomCursor />
         <div className="ambient-glow" aria-hidden="true" />
+        <div className="light-leak" aria-hidden="true" />
         <div className="film-grain" aria-hidden="true" />
 
         {/* The Global WebGL Scene (lazy-loaded for faster LCP/INP) */}

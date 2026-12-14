@@ -77,17 +77,17 @@ const About = () => {
             <picture>
               <source
                 type="image/avif"
-                srcSet="/Cyril-400.avif 400w, /Cyril-800.avif 800w, /Cyril.avif 1024w"
+                srcSet="/cyril-sham-portrait-400.avif 400w, /cyril-sham-portrait-800.avif 800w, /cyril-sham-portrait.avif 1024w"
                 sizes="(max-width: 1023px) 90vw, 420px"
               />
               <source
                 type="image/webp"
-                srcSet="/Cyril-400.webp 400w, /Cyril-800.webp 800w, /Cyril.webp 1024w"
+                srcSet="/cyril-sham-portrait-400.webp 400w, /cyril-sham-portrait-800.webp 800w, /cyril-sham-portrait.webp 1024w"
                 sizes="(max-width: 1023px) 90vw, 420px"
               />
               <img
-                src="/Cyril.jpeg"
-                srcSet="/Cyril-400.jpeg 400w, /Cyril-800.jpeg 800w, /Cyril.jpeg 1024w"
+                src="/cyril-sham-portrait.jpg"
+                srcSet="/cyril-sham-portrait-400.jpg 400w, /cyril-sham-portrait-800.jpg 800w, /cyril-sham-portrait.jpg 1024w"
                 sizes="(max-width: 1023px) 90vw, 420px"
                 alt="Cyril Sham J — Final-year B.Sc. Computer Science student and Creative Developer"
                 width="1024"

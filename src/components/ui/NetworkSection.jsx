@@ -6,11 +6,17 @@ import './NetworkSection.css';
 
 gsap.registerPlugin(ScrollTrigger);
 
+const conceptSentence =
+  'Network engineering shapes how I think about all digital systems — every layer of abstraction matters, every connection has a cost, and the architecture you choose determines everything that comes after.';
+
 const NetworkSection = () => {
   const sectionRef = useRef(null);
   const textRefs = useRef([]);
+  const scrubTextRef = useRef(null);
 
   useEffect(() => {
+    const isReducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
     let ctx = gsap.context(() => {
       ScrollTrigger.create({
         trigger: sectionRef.current,
@@ -19,6 +25,25 @@ const NetworkSection = () => {
         onEnter: () => useStore.getState().setSceneState('NETWORK'),
         onEnterBack: () => useStore.getState().setSceneState('NETWORK'),
       });
+
+      if (!isReducedMotion && scrubTextRef.current) {
+        const words = scrubTextRef.current.querySelectorAll('.scrub-word');
+        gsap.fromTo(
+          words,
+          { opacity: 0.22 },
+          {
+            opacity: 1,
+            stagger: 0.08,
+            ease: 'none',
+            scrollTrigger: {
+              trigger: scrubTextRef.current,
+              start: 'top 80%',
+              end: 'bottom 45%',
+              scrub: true,
+            },
+          }
+        );
+      }
       
       const tl = gsap.timeline({
         scrollTrigger: {
@@ -64,8 +89,12 @@ const NetworkSection = () => {
               <span key={concept} className="technical-text network-concept-tag">{concept}</span>
             ))}
           </div>
-          <p className="network-concept-text">
-            Network engineering shapes how I think about all digital systems — every layer of abstraction matters, every connection has a cost, and the architecture you choose determines everything that comes after.
+          <p className="network-concept-text" ref={scrubTextRef} aria-label={conceptSentence}>
+            {conceptSentence.split(' ').map((word, i) => (
+              <span key={i} className="scrub-word" style={{ display: 'inline-block', marginRight: '0.3em' }}>
+                {word}
+              </span>
+            ))}
           </p>
         </div>
 

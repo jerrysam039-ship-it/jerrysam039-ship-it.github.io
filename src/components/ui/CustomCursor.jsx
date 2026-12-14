@@ -4,6 +4,7 @@ import './CustomCursor.css';
 
 const CustomCursor = () => {
   const cursorRef = useRef(null);
+  const trailRef = useRef(null);
   const [cursorState, setCursorState] = useState('DEFAULT'); // DEFAULT, LINK, PROJECT, IMAGE, NAVIGATION
   const [text, setText] = useState('');
 
@@ -14,13 +15,17 @@ const CustomCursor = () => {
     if (isTouchDevice || isReducedMotion) return;
 
     const cursorEl = cursorRef.current;
+    const trailEl = trailRef.current;
     if (!cursorEl) return;
 
     // Center cursor initially by moving it off screen until first move
     gsap.set(cursorEl, { xPercent: -50, yPercent: -50, opacity: 0 });
+    if (trailEl) gsap.set(trailEl, { xPercent: -50, yPercent: -50, opacity: 0 });
 
     const xTo = gsap.quickTo(cursorEl, 'x', { duration: 0.16, ease: 'power3.out' });
     const yTo = gsap.quickTo(cursorEl, 'y', { duration: 0.16, ease: 'power3.out' });
+    const trailXTo = trailEl ? gsap.quickTo(trailEl, 'x', { duration: 0.42, ease: 'power3.out' }) : null;
+    const trailYTo = trailEl ? gsap.quickTo(trailEl, 'y', { duration: 0.42, ease: 'power3.out' }) : null;
 
     let isFirstMove = true;
     let activeMagnetic = null;
@@ -28,6 +33,7 @@ const CustomCursor = () => {
     const onMouseMove = (e) => {
       if (isFirstMove) {
         gsap.to(cursorEl, { opacity: 1, duration: 0.3 });
+        if (trailEl) gsap.to(trailEl, { opacity: 0.55, duration: 0.4 });
         isFirstMove = false;
       }
 
@@ -46,6 +52,10 @@ const CustomCursor = () => {
       } else {
         xTo(e.clientX);
         yTo(e.clientY);
+      }
+      if (trailXTo && trailYTo) {
+        trailXTo(e.clientX);
+        trailYTo(e.clientY);
       }
     };
 
@@ -121,10 +131,13 @@ const CustomCursor = () => {
   if (isTouchDevice || isReducedMotion) return null;
 
   return (
-    <div className={`custom-cursor state-${cursorState.toLowerCase()}`} ref={cursorRef}>
-      <div className="cursor-dot"></div>
-      <div className="cursor-text">{text}</div>
-    </div>
+    <>
+      <div className="cursor-trail" ref={trailRef} aria-hidden="true" />
+      <div className={`custom-cursor state-${cursorState.toLowerCase()}`} ref={cursorRef}>
+        <div className="cursor-dot"></div>
+        <div className="cursor-text">{text}</div>
+      </div>
+    </>
   );
 };
 

@@ -24,6 +24,20 @@ const ExperimentDetail = () => {
   const pageTitle = rawTitle.length > 60 ? `${experiment.title.slice(0, 42)}… | Cyril Sham J` : rawTitle;
   const pageDesc = (experiment.description || experiment.title).slice(0, 158);
 
+  const experimentSchema = {
+    '@context': 'https://schema.org',
+    '@type': 'CreativeWork',
+    name: experiment.title,
+    description: pageDesc,
+    url: canonicalUrl,
+    author: {
+      '@type': 'Person',
+      '@id': 'https://cyrilsham.me/#person',
+      name: 'Cyril Sham J',
+      url: 'https://cyrilsham.me/',
+    },
+  };
+
   const breadcrumbSchema = {
     '@context': 'https://schema.org',
     '@type': 'BreadcrumbList',
@@ -49,6 +63,7 @@ const ExperimentDetail = () => {
         <meta name="twitter:title" content={pageTitle} />
         <meta name="twitter:description" content={pageDesc} />
         <meta name="twitter:image" content="https://cyrilsham.me/og-image.png" />
+        <script type="application/ld+json">{JSON.stringify(experimentSchema)}</script>
         <script type="application/ld+json">{JSON.stringify(breadcrumbSchema)}</script>
       </Helmet>
 

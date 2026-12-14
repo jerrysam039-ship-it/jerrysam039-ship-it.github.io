@@ -48,6 +48,20 @@
   border: none;
 }
 
+.cursor-trail {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 28px;
+  height: 28px;
+  border-radius: 50%;
+  border: 1px solid rgba(255, 255, 255, 0.45);
+  pointer-events: none;
+  z-index: calc(var(--z-cursor) - 1);
+  mix-blend-mode: difference;
+  will-change: transform;
+}
+
 .state-project .cursor-text,
 .state-image .cursor-text,
 .state-navigation .cursor-text {

@@ -39,8 +39,9 @@ const Hero = () => {
       });
 
       if (!isReducedMotion) {
+        const chars = titleRef.current ? titleRef.current.querySelectorAll('.hero-char') : [];
         tl.fromTo(imageRef.current, { clipPath: 'inset(100% 0 0 0)', scale: 1.1 }, { clipPath: 'inset(0% 0 0 0)', scale: 1, duration: 1.5 })
-          .fromTo(titleRef.current, { y: 50, opacity: 0 }, { y: 0, opacity: 1 }, '-=1')
+          .fromTo(chars, { yPercent: 110, opacity: 0 }, { yPercent: 0, opacity: 1, duration: 0.9, stagger: 0.035, ease: 'power3.out' }, '-=1.1')
           .fromTo(subtitleRef.current, { y: 20, opacity: 0 }, { y: 0, opacity: 1 }, '-=0.8')
           .fromTo(tagsRef.current, { y: 20, opacity: 0 }, { y: 0, opacity: 1 }, '-=0.9')
           .fromTo(statementRef.current, { scale: 0.9, opacity: 0 }, { scale: 1, opacity: 1 }, '-=0.7')
@@ -87,17 +88,17 @@ const Hero = () => {
           <picture>
             <source
               type="image/avif"
-              srcSet="/Cyril-400.avif 400w, /Cyril-800.avif 800w, /Cyril.avif 1024w"
+              srcSet="/cyril-sham-portrait-400.avif 400w, /cyril-sham-portrait-800.avif 800w, /cyril-sham-portrait.avif 1024w"
               sizes="(max-width: 1023px) 280px, 360px"
             />
             <source
               type="image/webp"
-              srcSet="/Cyril-400.webp 400w, /Cyril-800.webp 800w, /Cyril.webp 1024w"
+              srcSet="/cyril-sham-portrait-400.webp 400w, /cyril-sham-portrait-800.webp 800w, /cyril-sham-portrait.webp 1024w"
               sizes="(max-width: 1023px) 280px, 360px"
             />
             <img
-              src="/Cyril.jpeg"
-              srcSet="/Cyril-400.jpeg 400w, /Cyril-800.jpeg 800w, /Cyril.jpeg 1024w"
+              src="/cyril-sham-portrait.jpg"
+              srcSet="/cyril-sham-portrait-400.jpg 400w, /cyril-sham-portrait-800.jpg 800w, /cyril-sham-portrait.jpg 1024w"
               sizes="(max-width: 1023px) 280px, 360px"
               alt="Cyril Sham J — Creative Developer and Network Engineer portrait"
               width="1024"
@@ -112,7 +113,18 @@ const Hero = () => {
         </div>
 
         <div className="hero-content">
-          <h1 className="display-text hero-title" ref={titleRef}>CYRIL SHAM J</h1>
+          <h1 className="display-text hero-title" ref={titleRef} aria-label="CYRIL SHAM J">
+            {'CYRIL SHAM J'.split('').map((char, idx) => (
+              <span
+                key={idx}
+                className="hero-char"
+                aria-hidden="true"
+                style={{ display: 'inline-block', whiteSpace: char === ' ' ? 'pre' : 'normal' }}
+              >
+                {char}
+              </span>
+            ))}
+          </h1>
           
           <h2 className="hero-subtitle technical-text" ref={subtitleRef}>
             B.SC. COMPUTER SCIENCE — FINAL YEAR

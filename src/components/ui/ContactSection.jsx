@@ -132,7 +132,7 @@ const ContactSection = () => {
               <a href="#contact" className="footer-nav-link technical-text" onClick={(e) => { e.preventDefault(); document.getElementById('contact')?.scrollIntoView({ behavior: 'smooth' }); }}>CONTACT</a>
             </nav>
             <div className="footer-right">
-               <span className="footer-year">© {new Date().getFullYear()} · Last updated <time dateTime="2026-12-14">Dec 14, 2026</time></span>
+               <span className="footer-year">© {Math.max(2027, new Date().getFullYear())} Cyril Sham J · Last updated <time dateTime="2026-12-14">Dec 14, 2026</time></span>
             </div>
           </div>
           

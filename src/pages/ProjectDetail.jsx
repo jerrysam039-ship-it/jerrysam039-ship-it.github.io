@@ -86,6 +86,7 @@ const ProjectDetail = () => {
     genre: project.category,
     author: {
       '@type': 'Person',
+      '@id': 'https://cyrilsham.me/#person',
       name: 'Cyril Sham J',
       url: 'https://cyrilsham.me/',
     },

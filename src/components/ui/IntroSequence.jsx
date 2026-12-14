@@ -4,6 +4,9 @@ import './IntroSequence.css';
 
 const IntroSequence = ({ onComplete }) => {
   const containerRef = useRef(null);
+  const counterRef = useRef(null);
+  const curtainTopRef = useRef(null);
+  const curtainBottomRef = useRef(null);
   const text1Ref = useRef(null);
   const text2Ref = useRef(null);
   const text3Ref = useRef(null);
@@ -15,22 +18,33 @@ const IntroSequence = ({ onComplete }) => {
 
   useEffect(() => {
     let ctx = gsap.context(() => {
-      const tl = gsap.timeline({
-        onComplete: () => {
-          gsap.to(containerRef.current, {
-            opacity: 0,
-            duration: 1,
-            ease: 'power2.inOut',
-            onComplete: onComplete
-          });
-        }
-      });
-
       const isReducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
       if (isReducedMotion) {
         onComplete();
         return;
       }
+
+      const progressObj = { val: 0 };
+      gsap.to(progressObj, {
+        val: 100,
+        duration: 4.5,
+        ease: 'power2.inOut',
+        onUpdate: () => {
+          if (counterRef.current) {
+            counterRef.current.textContent = `${String(Math.round(progressObj.val)).padStart(2, '0')}%`;
+          }
+        },
+      });
+
+      const tl = gsap.timeline({
+        onComplete: () => {
+          const exitTl = gsap.timeline({ onComplete });
+          exitTl
+            .to(curtainTopRef.current, { yPercent: -100, duration: 0.9, ease: 'power4.inOut' }, 0)
+            .to(curtainBottomRef.current, { yPercent: 100, duration: 0.9, ease: 'power4.inOut' }, 0)
+            .to(containerRef.current, { opacity: 0, duration: 0.35, ease: 'power2.out' }, '-=0.35');
+        }
+      });
 
       // Sequence
       tl.to(text1Ref.current, { opacity: 1, duration: 0.5 })
@@ -74,7 +88,10 @@ const IntroSequence = ({ onComplete }) => {
   }, [onComplete]);
 
   return (
-    <div className="intro-sequence" ref={containerRef}>
+    <div className="intro-sequence" ref={containerRef} aria-hidden="true">
+      <div className="intro-curtain intro-curtain-top" ref={curtainTopRef}></div>
+      <div className="intro-curtain intro-curtain-bottom" ref={curtainBottomRef}></div>
+      <div className="intro-counter technical-text" ref={counterRef}>00%</div>
       <div className="intro-system-text technical-text">
         <div ref={text1Ref} className="intro-step">INITIALIZING</div>
         <div ref={text2Ref} className="intro-step">SYSTEM</div>

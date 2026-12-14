@@ -35,8 +35,8 @@ export const contactData = {
     },
     instagram: {
       label: "INSTAGRAM",
-      value: "__jerry.sam__",
-      link: "https://www.instagram.com/__jerry.sam__/",
+      value: "__sxm._.zip__",
+      link: "https://www.instagram.com/__sxm._.zip__/",
       action: "FOLLOW",
       cursor: "FOLLOW"
     },

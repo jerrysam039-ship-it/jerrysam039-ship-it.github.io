@@ -46,6 +46,13 @@ export const contactData = {
       link: "https://github.com/jerrysam039-ship-it",
       action: "FOLLOW",
       cursor: "FOLLOW"
+    },
+    linkedin: {
+      label: "LINKEDIN",
+      value: "cyril-sham-0892b03a4",
+      link: "https://www.linkedin.com/in/cyril-sham-0892b03a4/",
+      action: "FOLLOW",
+      cursor: "FOLLOW"
     }
   }
 };

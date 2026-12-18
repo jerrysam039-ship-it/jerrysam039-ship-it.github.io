@@ -1,6 +1,7 @@
 import React, { useEffect } from 'react';
 import { useParams, Link, useNavigate } from 'react-router-dom';
 import { Helmet } from 'react-helmet-async';
+import JsonLd from '../components/seo/JsonLd';
 import { experiments } from '../data/experiments';
 import './ExperimentDetail.css';
 
@@ -64,9 +65,9 @@ const ExperimentDetail = () => {
         <meta name="twitter:title" content={pageTitle} />
         <meta name="twitter:description" content={pageDesc} />
         <meta name="twitter:image" content="https://cyrilsham.me/og-image.png" />
-        <script type="application/ld+json">{JSON.stringify(experimentSchema)}</script>
-        <script type="application/ld+json">{JSON.stringify(breadcrumbSchema)}</script>
       </Helmet>
+      <JsonLd data={experimentSchema} />
+      <JsonLd data={breadcrumbSchema} />
 
       <nav className="experiment-nav">
         <Link to="/" data-cursor="LINK" className="back-link">

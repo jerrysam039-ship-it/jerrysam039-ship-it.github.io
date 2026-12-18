@@ -118,6 +118,7 @@ const ContactSection = () => {
           <ContactRow channelKey="phone" channel={contactData.channels.phone} />
           <ContactRow channelKey="instagram" channel={contactData.channels.instagram} />
           <ContactRow channelKey="github" channel={contactData.channels.github} />
+          <ContactRow channelKey="linkedin" channel={contactData.channels.linkedin} />
         </div>
 
         <footer className="minimal-footer">

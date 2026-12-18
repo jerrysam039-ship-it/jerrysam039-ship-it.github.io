@@ -1,6 +1,7 @@
 import React from 'react';
 import { Link } from 'react-router-dom';
 import { Helmet } from 'react-helmet-async';
+import JsonLd from '../components/seo/JsonLd';
 import { articles } from '../data/writing';
 
 const WritingPage = () => {
@@ -35,8 +36,8 @@ const WritingPage = () => {
         <meta name="twitter:title" content={pageTitle} />
         <meta name="twitter:description" content={pageDesc} />
         <meta name="twitter:image" content="https://cyrilsham.me/og-image.png" />
-        <script type="application/ld+json">{JSON.stringify(breadcrumbSchema)}</script>
       </Helmet>
+      <JsonLd data={breadcrumbSchema} />
 
       <nav aria-label="Breadcrumb" className="technical-text" style={{ marginBottom: '2rem', display: 'flex', gap: '0.5rem' }}>
         <Link to="/">Home</Link>

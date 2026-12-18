@@ -1,6 +1,7 @@
 import React, { useEffect, useRef } from 'react';
 import { useParams, useNavigate } from 'react-router-dom';
 import { Helmet } from 'react-helmet-async';
+import JsonLd from '../components/seo/JsonLd';
 import gsap from 'gsap';
 import { ScrollTrigger } from 'gsap/ScrollTrigger';
 import { useStore } from '../utils/store';
@@ -118,9 +119,9 @@ const ProjectDetail = () => {
         <meta name="twitter:title" content={pageTitle} />
         <meta name="twitter:description" content={pageDesc} />
         <meta name="twitter:image" content="https://cyrilsham.me/og-image.png" />
-        <script type="application/ld+json">{JSON.stringify(projectSchema)}</script>
-        <script type="application/ld+json">{JSON.stringify(breadcrumbSchema)}</script>
       </Helmet>
+      <JsonLd data={projectSchema} />
+      <JsonLd data={breadcrumbSchema} />
 
       <div className="project-detail-overlay">
         <nav aria-label="Breadcrumb" className="technical-text" style={{ marginBottom: '1.5rem', display: 'flex', gap: '0.5rem', flexWrap: 'wrap' }}>

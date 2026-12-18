@@ -1,6 +1,7 @@
 import React from 'react';
 import { Link } from 'react-router-dom';
 import { Helmet } from 'react-helmet-async';
+import JsonLd from '../components/seo/JsonLd';
 import { faqItems } from '../data/faq';
 import { projects } from '../data/projects';
 
@@ -55,10 +56,10 @@ const AboutPage = () => {
         <meta name="twitter:title" content={pageTitle} />
         <meta name="twitter:description" content={pageDesc} />
         <meta name="twitter:image" content="https://cyrilsham.me/og-image.png" />
-        <script type="application/ld+json">{JSON.stringify(profileSchema)}</script>
-        <script type="application/ld+json">{JSON.stringify(breadcrumbSchema)}</script>
-        <script type="application/ld+json">{JSON.stringify(faqSchema)}</script>
       </Helmet>
+      <JsonLd data={profileSchema} />
+      <JsonLd data={breadcrumbSchema} />
+      <JsonLd data={faqSchema} />
 
       <nav aria-label="Breadcrumb" className="technical-text" style={{ marginBottom: '2rem', display: 'flex', gap: '0.5rem' }}>
         <Link to="/">Home</Link>
@@ -114,6 +115,7 @@ const AboutPage = () => {
         <Link to="/">Home</Link>
         <Link to="/writing">Writing &amp; Articles</Link>
         <Link to="/contact">Contact Cyril Sham J</Link>
+        <a href="https://www.linkedin.com/in/cyril-sham-0892b03a4/" target="_blank" rel="me noopener noreferrer">LinkedIn</a>
         <a href="https://github.com/jerrysam039-ship-it" target="_blank" rel="me noopener noreferrer">GitHub</a>
         <a href="https://www.instagram.com/__sxm._.zip__/" target="_blank" rel="me noopener noreferrer">Instagram</a>
         <span>© {Math.max(2027, new Date().getFullYear())} Cyril Sham J</span>

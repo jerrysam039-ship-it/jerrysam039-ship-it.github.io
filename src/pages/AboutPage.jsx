@@ -114,6 +114,8 @@ const AboutPage = () => {
         <Link to="/">Home</Link>
         <Link to="/writing">Writing &amp; Articles</Link>
         <Link to="/contact">Contact Cyril Sham J</Link>
+        <a href="https://github.com/jerrysam039-ship-it" target="_blank" rel="me noopener noreferrer">GitHub</a>
+        <a href="https://www.instagram.com/__sxm._.zip__/" target="_blank" rel="me noopener noreferrer">Instagram</a>
         <span>© {Math.max(2027, new Date().getFullYear())} Cyril Sham J</span>
       </footer>
     </main>

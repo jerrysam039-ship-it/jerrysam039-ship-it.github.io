@@ -100,7 +100,7 @@ const Hero = () => {
               src="/cyril-sham-portrait.jpg"
               srcSet="/cyril-sham-portrait-400.jpg 400w, /cyril-sham-portrait-800.jpg 800w, /cyril-sham-portrait.jpg 1024w"
               sizes="(max-width: 1023px) 280px, 360px"
-              alt="Cyril Sham J — Creative Developer and Network Engineer portrait"
+              alt="Cyril Sham J, creative developer and network engineer"
               width="1024"
               height="1280"
               className="hero-image"
@@ -113,22 +113,27 @@ const Hero = () => {
         </div>
 
         <div className="hero-content">
-          <h1 className="display-text hero-title" ref={titleRef} aria-label="CYRIL SHAM J">
-            {'CYRIL SHAM J'.split('').map((char, idx) => (
-              <span
-                key={idx}
-                className="hero-char"
-                aria-hidden="true"
-                style={{ display: 'inline-block', whiteSpace: char === ' ' ? 'pre' : 'normal' }}
-              >
-                {char}
-              </span>
-            ))}
+          <h1 className="hero-title-group" ref={titleRef} aria-label="Cyril Sham J — Creative Developer & Network Engineer">
+            <span className="display-text hero-title" style={{ display: 'block' }}>
+              {'CYRIL SHAM J'.split('').map((char, idx) => (
+                <span
+                  key={idx}
+                  className="hero-char"
+                  aria-hidden="true"
+                  style={{ display: 'inline-block', whiteSpace: char === ' ' ? 'pre' : 'normal' }}
+                >
+                  {char}
+                </span>
+              ))}
+            </span>
+            <span className="hero-subtitle technical-text" style={{ display: 'block', marginTop: '0.75rem' }}>
+              CREATIVE DEVELOPER &amp; NETWORK ENGINEER
+            </span>
           </h1>
           
-          <h2 className="hero-subtitle technical-text" ref={subtitleRef}>
+          <p className="hero-subtitle technical-text" ref={subtitleRef}>
             B.SC. COMPUTER SCIENCE — FINAL YEAR
-          </h2>
+          </p>
           
           <div className="hero-tags technical-text" ref={tagsRef}>
             <span>NETWORK ENGINEERING</span>

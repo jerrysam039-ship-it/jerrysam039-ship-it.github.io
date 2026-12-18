@@ -46,7 +46,9 @@ const Home = ({ introFinished, setIntroFinished }) => {
         <meta name="description" content={pageDescription} />
         <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1" />
         <link rel="canonical" href={canonicalUrl} />
-        <meta property="og:type" content="website" />
+        <meta property="og:type" content={isContactRoute ? 'website' : 'profile'} />
+        {!isContactRoute && <meta property="profile:first_name" content="Cyril Sham" />}
+        {!isContactRoute && <meta property="profile:last_name" content="J" />}
         <meta property="og:url" content={canonicalUrl} />
         <meta property="og:title" content={pageTitle} />
         <meta property="og:description" content={pageDescription} />

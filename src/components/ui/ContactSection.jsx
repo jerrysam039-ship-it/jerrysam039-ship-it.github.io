@@ -29,7 +29,7 @@ const ContactRow = ({ channelKey, channel }) => {
       className="contact-row" 
       data-cursor={channel.cursor}
       target={channel.action === 'FOLLOW' || channel.action === 'CHAT' ? "_blank" : "_self"}
-      rel="noopener noreferrer"
+      rel={channel.action === 'FOLLOW' ? "me noopener noreferrer" : "noopener noreferrer"}
     >
       <div className="contact-row-label">{channel.label}</div>
       <div className="contact-row-value">{channel.value}</div>

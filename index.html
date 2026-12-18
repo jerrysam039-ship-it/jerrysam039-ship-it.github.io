@@ -27,7 +27,10 @@
     </script>
 
     <!-- Open Graph -->
-    <meta property="og:type" content="website" />
+    <meta property="og:type" content="profile" />
+    <meta property="profile:first_name" content="Cyril Sham" />
+    <meta property="profile:last_name" content="J" />
+    <meta property="profile:username" content="jerrysam039-ship-it" />
     <meta property="og:url" content="https://cyrilsham.me/" />
     <meta property="og:title" content="Cyril Sham J — Creative Developer &amp; Network Engineer" />
     <meta property="og:description" content="Portfolio of Cyril Sham J, final-year B.Sc. Computer Science student at Loyola College of Arts and Science, Mettala, building web &amp; network systems." />
@@ -36,7 +39,7 @@
     <meta property="og:image:height" content="630" />
     <meta property="og:image:alt" content="Cyril Sham J — Creative Developer &amp; Network Engineer" />
     <meta property="og:locale" content="en_IN" />
-    <meta property="og:site_name" content="Cyril Sham J Portfolio" />
+    <meta property="og:site_name" content="Cyril Sham J" />
 
     <!-- Twitter Card -->
     <meta name="twitter:card" content="summary_large_image" />
@@ -47,88 +50,86 @@
 
     <!-- Theme / Icons / Manifest -->
     <meta name="theme-color" content="#030305" />
-    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
-    <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png" />
-    <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png" />
+    <link rel="icon" href="/favicon.ico" sizes="48x48" />
+    <link rel="icon" href="/icon.svg" type="image/svg+xml" />
+    <link rel="icon" type="image/png" sizes="48x48" href="/icon-48.png" />
     <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png" />
-    <link rel="manifest" href="/manifest.json" />
+    <link rel="manifest" href="/site.webmanifest" />
 
-    <!-- Structured Data: Person -->
+    <!-- Structured Data: Identity @graph (Person, WebSite, ProfilePage) -->
     <script type="application/ld+json">
     {
       "@context": "https://schema.org",
-      "@type": "Person",
-      "@id": "https://cyrilsham.me/#person",
-      "name": "Cyril Sham J",
-      "url": "https://cyrilsham.me/",
-      "image": "https://cyrilsham.me/cyril-sham-portrait.jpg",
-      "email": "mailto:jerrysam039@gmail.com",
-      "telephone": "+91-9360424813",
-      "jobTitle": "Creative Developer & Network Engineer",
-      "description": "Cyril Sham J is a final-year B.Sc. Computer Science student at Loyola College of Arts and Science, Mettala, India, specializing in Creative Development, Frontend Engineering, and Network Systems.",
-      "address": {
-        "@type": "PostalAddress",
-        "addressLocality": "Mettala",
-        "addressRegion": "Tamil Nadu",
-        "addressCountry": "IN"
-      },
-      "alumniOf": {
-        "@type": "EducationalOrganization",
-        "name": "Loyola College of Arts and Science, Mettala"
-      },
-      "worksFor": {
-        "@type": "Organization",
-        "name": "Loyola Media Team",
-        "url": "https://www.loyolamediateam.online"
-      },
-      "knowsAbout": [
-        "React",
-        "JavaScript",
-        "HTML5",
-        "CSS3",
-        "Vite",
-        "Three.js",
-        "React Three Fiber",
-        "WebGL",
-        "GSAP",
-        "ScrollTrigger",
-        "Network Engineering",
-        "TCP/IP",
-        "Routing",
-        "Switching",
-        "VLANs",
-        "Subnetting",
-        "Design Systems"
-      ],
-      "sameAs": [
-        "https://github.com/jerrysam039-ship-it",
-        "https://www.instagram.com/__sxm._.zip__/"
+      "@graph": [
+        {
+          "@type": "Person",
+          "@id": "https://cyrilsham.me/#person",
+          "name": "Cyril Sham J",
+          "alternateName": ["Cyril Sham"],
+          "url": "https://cyrilsham.me/",
+          "image": "https://cyrilsham.me/cyril-sham-portrait.jpg",
+          "email": "mailto:jerrysam039@gmail.com",
+          "telephone": "+91-9360424813",
+          "jobTitle": "Creative Developer & Network Engineer",
+          "description": "Cyril Sham J is a final-year B.Sc. Computer Science student at Loyola College of Arts and Science, Mettala, Tamil Nadu, India, specializing in Creative Development, Frontend Engineering, and Network Systems.",
+          "address": {
+            "@type": "PostalAddress",
+            "addressLocality": "Mettala",
+            "addressRegion": "Tamil Nadu",
+            "addressCountry": "IN"
+          },
+          "alumniOf": {
+            "@type": "EducationalOrganization",
+            "name": "Loyola College of Arts and Science, Mettala"
+          },
+          "worksFor": {
+            "@type": "Organization",
+            "name": "Loyola Media Team",
+            "url": "https://www.loyolamediateam.online"
+          },
+          "knowsAbout": [
+            "React",
+            "JavaScript",
+            "HTML5",
+            "CSS3",
+            "Vite",
+            "Three.js",
+            "React Three Fiber",
+            "WebGL",
+            "GSAP",
+            "ScrollTrigger",
+            "Network Engineering",
+            "TCP/IP",
+            "Routing",
+            "Switching",
+            "VLANs",
+            "Subnetting",
+            "Design Systems"
+          ],
+          "sameAs": [
+            "https://github.com/jerrysam039-ship-it",
+            "https://www.instagram.com/__sxm._.zip__/"
+          ]
+        },
+        {
+          "@type": "WebSite",
+          "@id": "https://cyrilsham.me/#website",
+          "name": "Cyril Sham J — Portfolio",
+          "alternateName": ["Cyril Sham", "cyrilsham.me"],
+          "url": "https://cyrilsham.me/",
+          "description": "Portfolio of Cyril Sham J — Creative Developer and Network Engineer",
+          "copyrightYear": 2027,
+          "copyrightHolder": { "@id": "https://cyrilsham.me/#person" },
+          "publisher": { "@id": "https://cyrilsham.me/#person" }
+        },
+        {
+          "@type": "ProfilePage",
+          "@id": "https://cyrilsham.me/#profilepage",
+          "url": "https://cyrilsham.me/",
+          "dateModified": "2026-12-18",
+          "mainEntity": { "@id": "https://cyrilsham.me/#person" }
+        }
       ]
-    }
-    </script>
-
-    <!-- Structured Data: WebSite -->
-    <script type="application/ld+json">
-    {
-      "@context": "https://schema.org",
-      "@type": "WebSite",
-      "@id": "https://cyrilsham.me/#website",
-      "name": "Cyril Sham J Portfolio",
-      "url": "https://cyrilsham.me/",
-      "description": "Portfolio of Cyril Sham J — Creative Developer and Network Engineer",
-      "copyrightYear": 2027,
-      "copyrightHolder": { "@id": "https://cyrilsham.me/#person" },
-      "publisher": { "@id": "https://cyrilsham.me/#person" }
-    }
-    </script>
-
-    <!-- Structured Data: ProfilePage -->
-    <script type="application/ld+json">
-    {
-      "@context": "https://schema.org",
-      "@type": "ProfilePage",
-      "dateModified": "2026-12-14",
-      "mainEntity": { "@id": "https://cyrilsham.me/#person" }
     }
     </script>
 

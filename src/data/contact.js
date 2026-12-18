@@ -19,6 +19,20 @@ export const contactData = {
       action: "COPY",
       cursor: "CONNECT"
     },
+    domainEmail: {
+      label: "DOMAIN EMAIL",
+      value: "contact@cyrilsham.me",
+      link: "mailto:contact@cyrilsham.me",
+      action: "COPY",
+      cursor: "CONNECT"
+    },
+    cyronixEmail: {
+      label: "CYRONIX EMAIL",
+      value: "cyronix@cyrilsham.me",
+      link: "mailto:cyronix@cyrilsham.me",
+      action: "COPY",
+      cursor: "CONNECT"
+    },
     whatsapp: {
       label: "WHATSAPP",
       value: "+91 9360424813",

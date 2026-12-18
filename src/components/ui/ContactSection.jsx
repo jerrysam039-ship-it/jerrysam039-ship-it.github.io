@@ -114,6 +114,8 @@ const ContactSection = () => {
         <div className="contact-channels">
           <ContactRow channelKey="personalEmail" channel={contactData.channels.personalEmail} />
           <ContactRow channelKey="officialEmail" channel={contactData.channels.officialEmail} />
+          <ContactRow channelKey="domainEmail" channel={contactData.channels.domainEmail} />
+          <ContactRow channelKey="cyronixEmail" channel={contactData.channels.cyronixEmail} />
           <ContactRow channelKey="whatsapp" channel={contactData.channels.whatsapp} />
           <ContactRow channelKey="phone" channel={contactData.channels.phone} />
           <ContactRow channelKey="instagram" channel={contactData.channels.instagram} />

@@ -27,6 +27,6 @@ export const faqItems = [
   {
     question: "How can I contact Cyril Sham J for collaboration or projects?",
     answer:
-      "You can reach Cyril Sham J by personal email at jerrysam039@gmail.com, official college email at cyrilsham@loyolacollege.ac.in, WhatsApp or phone at +91 9360424813, GitHub (@jerrysam039-ship-it), or Instagram (@__sxm._.zip__)."
+      "You can reach Cyril Sham J by email at contact@cyrilsham.me, cyronix@cyrilsham.me, jerrysam039@gmail.com, or cyrilsham@loyolacollege.ac.in, WhatsApp or phone at +91 9360424813, LinkedIn (cyril-sham-0892b03a4), GitHub (@jerrysam039-ship-it), or Instagram (@__sxm._.zip__)."
   }
 ];

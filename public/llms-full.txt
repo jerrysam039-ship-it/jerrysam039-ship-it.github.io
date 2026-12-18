@@ -52,6 +52,8 @@ Cyril Sham J builds digital products the same way a network engineer builds infr
 - `exp-06`: What if complexity could be made calm? (`/lab/what-if-complexity-could-be-made-calm`)
 
 ## 5. Contact & Social Handles
+- Contact Email: contact@cyrilsham.me
+- Cyronix Email: cyronix@cyrilsham.me
 - Personal Email: jerrysam039@gmail.com
 - Official Email: cyrilsham@loyolacollege.ac.in
 - Phone / WhatsApp: +91 9360424813 (https://wa.me/919360424813)

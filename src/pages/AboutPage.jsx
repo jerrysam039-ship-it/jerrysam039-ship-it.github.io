@@ -16,7 +16,7 @@ const AboutPage = () => {
   const profileSchema = {
     '@context': 'https://schema.org',
     '@type': 'ProfilePage',
-    dateModified: '2026-12-14',
+    dateModified: '2026-12-19T01:25:00+05:30',
     mainEntity: { '@id': 'https://cyrilsham.me/#person' },
   };
 

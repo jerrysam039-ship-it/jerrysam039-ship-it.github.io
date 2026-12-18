@@ -5,6 +5,7 @@ import Hero from '../components/ui/Hero';
 import StatsMarquee from '../components/ui/StatsMarquee';
 import About from '../components/ui/About';
 import SkillsSection from '../components/ui/SkillsSection';
+import BuildCraftSection from '../components/ui/BuildCraftSection';
 import Philosophy from '../components/ui/Philosophy';
 import Journey from '../components/ui/Journey';
 import ProcessSection from '../components/ui/ProcessSection';
@@ -69,6 +70,7 @@ const Home = ({ introFinished, setIntroFinished }) => {
         <StatsMarquee />
         <About />
         <SkillsSection />
+        <BuildCraftSection />
         <Philosophy />
         <Journey />
         <ProcessSection />

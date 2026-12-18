@@ -1,0 +1,129 @@
+.build-craft-section {
+  position: relative;
+  padding: var(--space-16) 0 var(--space-24);
+  z-index: var(--z-content);
+}
+
+.build-craft-container {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-12);
+}
+
+.build-craft-header {
+  max-width: 700px;
+}
+
+.build-craft-eyebrow {
+  margin-bottom: var(--space-3);
+  color: var(--color-text-muted);
+}
+
+.build-craft-title {
+  font-family: var(--font-family-display);
+  font-size: clamp(2.25rem, 4.5vw, 4rem);
+  font-weight: 500;
+  letter-spacing: -0.03em;
+  line-height: 0.95;
+  color: var(--color-text-primary);
+  margin-bottom: var(--space-6);
+  text-transform: uppercase;
+}
+
+.build-craft-intro {
+  font-size: clamp(0.95rem, 1.1vw, 1.1rem);
+  line-height: 1.65;
+  color: var(--color-text-muted);
+}
+
+.build-craft-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 1.5rem;
+}
+
+@media (min-width: 768px) {
+  .build-craft-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+.build-craft-card {
+  position: relative;
+  background: rgba(10, 10, 12, 0.72);
+  border: 1px solid var(--color-border);
+  padding: var(--space-8);
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-4);
+  backdrop-filter: blur(8px);
+  -webkit-backdrop-filter: blur(8px);
+  transition: border-color var(--duration-fast) ease, background var(--duration-fast) ease, transform 0.25s ease;
+  will-change: transform;
+}
+
+.build-craft-card:hover {
+  border-color: var(--color-border-hover);
+  background: rgba(255, 255, 255, 0.04);
+}
+
+.build-craft-card-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding-bottom: var(--space-3);
+  border-bottom: 1px solid var(--color-border);
+}
+
+.build-craft-step {
+  color: var(--color-accent);
+}
+
+.build-craft-tag {
+  color: var(--color-text-muted);
+}
+
+.build-craft-card-title {
+  font-size: clamp(1.1rem, 1.4vw, 1.35rem);
+  color: var(--color-text-primary);
+  margin: 0;
+}
+
+.build-craft-card-body {
+  font-size: 0.92rem;
+  line-height: 1.65;
+  color: var(--color-text-muted);
+  flex-grow: 1;
+}
+
+.build-craft-points {
+  list-style: none;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  margin-top: var(--space-2);
+}
+
+.build-craft-point {
+  border: 1px solid var(--color-border);
+  border-radius: 4px;
+  padding: 0.25rem 0.6rem;
+  font-size: 0.65rem;
+  color: var(--color-text-muted);
+}
+
+.build-craft-footer {
+  display: flex;
+  justify-content: flex-start;
+}
+
+.build-craft-link {
+  color: var(--color-accent);
+  border-bottom: 1px solid var(--color-border);
+  padding-bottom: 0.25rem;
+  transition: border-color var(--duration-fast) ease;
+}
+
+.build-craft-link:hover {
+  border-color: var(--color-accent);
+}

@@ -37,8 +37,8 @@ const Philosophy = () => {
           scrollTrigger: {
             trigger: sectionRef.current,
             start: "top top",
-            end: "+=400%", // 4 sections of scroll
-            scrub: 1,
+            end: "+=160%",
+            scrub: 0.8,
             pin: true,
           }
         });
